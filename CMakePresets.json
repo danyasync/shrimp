@@ -1,0 +1,47 @@
+{
+  "version": 3,
+  "cmakeMinimumRequired": {
+    "major": 3,
+    "minor": 21,
+    "patch": 0
+  },
+  "configurePresets": [
+    {
+      "name": "release",
+      "displayName": "MSVC x64 Release",
+      "generator": "Visual Studio 17 2022",
+      "architecture": "x64",
+      "toolset": "host=x64",
+      "binaryDir": "${sourceDir}/build",
+      "installDir": "${sourceDir}/build/package",
+      "cacheVariables": {
+        "CMAKE_CONFIGURATION_TYPES": "Release"
+      }
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "release",
+      "configurePreset": "release",
+      "configuration": "Release"
+    },
+    {
+      "name": "admin",
+      "configurePreset": "release",
+      "configuration": "Release",
+      "targets": ["StellarAdmin"]
+    },
+    {
+      "name": "tools",
+      "configurePreset": "release",
+      "configuration": "Release",
+      "targets": ["ShrimpTools"]
+    },
+    {
+      "name": "bot",
+      "configurePreset": "release",
+      "configuration": "Release",
+      "targets": ["ShrimpBotCore"]
+    }
+  ]
+}

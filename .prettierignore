@@ -1,0 +1,11 @@
+**/vendor/**
+**/node_modules/**
+**/.wrangler/**
+**/dist/**
+/assets/
+/admin/
+/bin/
+/build/
+/server/build/
+/release/
+**/package-lock.json

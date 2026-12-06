@@ -1,0 +1,6 @@
+#pragma once
+
+namespace creep_build {
+    inline constexpr char version[] = "@PROJECT_VERSION@";
+    inline constexpr wchar_t version_wide[] = L"@PROJECT_VERSION@";
+}

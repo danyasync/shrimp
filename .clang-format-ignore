@@ -1,0 +1,10 @@
+**/vendor/**
+**/node_modules/**
+/build/**
+/server/build/**
+**/dist/**
+/assets/**
+/admin/**
+/bin/**
+/release/**
+**/*.generated.h

@@ -1,0 +1,15 @@
+{
+  "format": {
+    "line_width": 120,
+    "tab_size": 4,
+    "use_tabchars": false,
+    "line_ending": "unix",
+    "dangle_parens": true,
+    "command_case": "unchanged",
+    "keyword_case": "unchanged",
+    "enable_sort": false
+  },
+  "markup": {
+    "enable_markup": false
+  }
+}
